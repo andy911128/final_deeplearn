@@ -63,7 +63,7 @@ class _WebPageState extends State<WebPage> {
       ),
       body: InAppWebView(
         initialUrlRequest: URLRequest(
-          url: WebUri("https://a00c6f07c52683e414.gradio.live/"),
+          url: WebUri("http://10.0.2.2:3000/"),
         ),
         initialOptions: _options,
         onWebViewCreated: (controller) => _controller = controller,
